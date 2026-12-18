@@ -2,7 +2,7 @@
 
 React + Django app that compares up to 3 driving routes for a truck and recommends the safest one, based on weather at the truck's estimated arrival time at each checkpoint, load weight and travel time.
 
-- **Live app:** [your Vercel URL]
+- **Live app:** weather-truck-routing-sigma-six.vercel.app
 - **Loom walkthrough:** [your Loom URL]
 - **Backend API:**  https://weather-truck-routing-jdhy.onrender.com/api/health/
 
