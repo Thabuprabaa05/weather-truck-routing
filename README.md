@@ -4,7 +4,7 @@ React + Django app that compares up to 3 driving routes for a truck and recommen
 
 - **Live app:** [your Vercel URL]
 - **Loom walkthrough:** [your Loom URL]
-- **Backend API:** [your Render URL]/api/health/
+- **Backend API:**  https://weather-truck-routing-jdhy.onrender.com/api/health/
 
 ## What it does
 
