@@ -35,7 +35,7 @@ def analyze_view(request):
     if interval not in (10, 25, 50):
         return Response({"error": "Interval must be 10, 25 or 50 miles."}, status=400)
     now = datetime.now(timezone.utc)
-    if departure < now - timedelta(hours=6) or departure > now + timedelta(days=5):
+    if departure < now - timedelta(hours=6) or departure > now + timedelta(days=2):
         return Response({"error": "Departure must be within the next 5 days (forecast window)."}, status=400)
 
     try:
