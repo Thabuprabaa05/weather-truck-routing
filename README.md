@@ -3,7 +3,7 @@
 React + Django app that compares up to 3 driving routes for a truck and recommends the safest one, based on weather at the truck's estimated arrival time at each checkpoint, load weight and travel time.
 
 - **Live app:** https://weather-truck-routing-thabu.vercel.app/
-- **Loom walkthrough:** [your Loom URL]
+- **Loom walkthrough:** https://www.loom.com/share/539955c20e0f4d6ca3fee77709412208
 - **Backend API:**  https://weather-truck-routing-jdhy.onrender.com/api/health/
 
 ## What it does
